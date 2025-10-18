@@ -1,0 +1,8 @@
+openai
+streamlit
+fastapi
+uvicorn
+stripe
+docker
+prefect
+requests
